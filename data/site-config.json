@@ -74,7 +74,7 @@
       "title": "Turning Ideas Into Action.",
       "text": "From global workshops to educational and community activities, our initiatives turn shared knowledge into practical learning experiences. Detailed information is published when the project is ready to share.",
       "list": [
-        { "title": "HERizon", "text": "Project details will be added when the official description is confirmed." },
+        { "title": "HERizon", "text": "Empowering Girls — further project details will be added when confirmed." },
         { "title": "Global Workshops", "text": "Sessions focused on personal statements, scholarships and university opportunities." },
         { "title": "Educational Activities", "text": "Learning activities will be listed here as they are confirmed." },
         { "title": "Community Initiatives", "text": "Community projects and ways to take part will be shared when ready." }
@@ -140,7 +140,7 @@
       "title": "Meet the Founder",
       "name": "Mariam Mahana",
       "role": "Founder of UNlearn To RElearn",
-      "text": "The founder portrait, biography and personal message will be added here when the official content is provided."
+      "text": "From a single classroom in a rural village in Egypt to global stages — rewriting the future of underserved youth by breaking educational isolation."
     },
     "cta": {
       "eyebrow": "Join the movement",
@@ -199,7 +199,7 @@
       "plannedTitle": "Prepared for future content",
       "plannedText": "These initiative pages are reserved for official details. Nothing is presented as confirmed until the information is supplied.",
       "planned": [
-        { "id": "herizon", "title": "HERizon", "text": "The official purpose and objectives will be added when confirmed.", "icon": "sparkles" },
+        { "id": "herizon", "title": "HERizon", "text": "Empowering Girls. Further official program details and objectives will be added when confirmed.", "icon": "sparkles" },
         { "id": "educational-activities", "title": "Educational Activities", "text": "Details of current activities will be shared as they are confirmed.", "icon": "book" },
         { "id": "community-initiatives", "title": "Community Initiatives", "text": "Community projects and participation details will be added when ready.", "icon": "users" }
       ],
@@ -248,7 +248,7 @@
         "Support workshops, educational activities and community initiatives"
       ],
       "founderTitle": "Founder",
-      "founderText": "UNlearn To RElearn was founded by Mariam Mahana. The official founding story, biography and portrait will be added here when provided.",
+      "founderText": "UNlearn To RElearn was founded by Mariam Mahana — from a single classroom in a rural village in Egypt to global stages, working to break educational isolation and expand opportunities for underserved youth.",
       "futureTitle": "Looking ahead",
       "futureText": "The platform will grow as content is approved: more opportunities, stories, workshops and educational resources can be added through structured content files without rebuilding the website."
     },
