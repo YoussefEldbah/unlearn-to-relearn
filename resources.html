@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Resources — UNlearn To RElearn</title>
+  <meta name="description" content="A growing library of approved educational articles, scholarship guides, application resources and useful links.">
+  <meta name="theme-color" content="#142B4A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Resources — UNlearn To RElearn">
+  <meta property="og:description" content="Knowledge worth sharing: educational guides and resources, added after approval.">
+  <meta property="og:image" content="assets/optimized/logo-navy.webp">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Resources","isPartOf":{"@type":"WebSite","name":"UNlearn To RElearn"}}</script>
+  <script src="js/content.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/filters.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-text="pages.resources.eyebrow">Knowledge library</p>
+        <h1 data-text="pages.resources.title">Resources</h1>
+        <p class="lead" data-text="pages.resources.text">A growing library of educational articles, guides and useful links. Entries are added here only after approval.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-label="Resource search">
+      <div class="container">
+        <h2 class="sr-only">Available resources</h2>
+        <div class="filter-bar" id="resource-filters">
+          <div class="filter-row">
+            <div class="search-field">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#search"></use></svg>
+              <label class="sr-only" for="resource-search">Search resources</label>
+              <input id="resource-search" type="search" autocomplete="off" placeholder="Search resources by title or topic" data-placeholder="pages.resources.searchPlaceholder">
+            </div>
+            <button class="btn btn--outline btn--small" type="button" id="resource-reset">Reset filters</button>
+          </div>
+          <div class="chip-list" id="resource-chips" role="group" aria-label="Filter resources by category"></div>
+        </div>
+        <div class="results-meta">
+          <p id="resource-count" aria-live="polite">Loading resources…</p>
+        </div>
+        <div id="resource-results"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer" class="site-footer"></div>
+</body>
+</html>

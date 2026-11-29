@@ -1,0 +1,59 @@
+/* Design tokens — UNlearn To RElearn */
+:root {
+  /* Brand palette */
+  --navy: #142B4A;
+  --navy-deep: #0F2038;
+  --navy-secondary: #203C5C;
+  --teal: #278C82;
+  --teal-dark: #1D7169;
+  --mint-soft: #E3F1EE;
+  --mint-light: #F0F8F6;
+  --bg: #F7F8FA;
+  --white: #FFFFFF;
+  --text: #142B4A;
+  --text-secondary: #334155;
+  --text-muted: #64748B;
+  --border: #E2E8F0;
+
+  /* Typography */
+  --font-heading: "Plus Jakarta Sans", "Manrope", "Segoe UI", Arial, sans-serif;
+  --font-body: "Inter", "Segoe UI", Arial, sans-serif;
+  --step--1: clamp(0.875rem, 0.84rem + 0.15vw, 0.9375rem);
+  --step-0: clamp(1rem, 0.96rem + 0.2vw, 1.0625rem);
+  --step-1: clamp(1.125rem, 1.06rem + 0.35vw, 1.25rem);
+  --step-2: clamp(1.35rem, 1.22rem + 0.65vw, 1.625rem);
+  --step-3: clamp(1.75rem, 1.5rem + 1.2vw, 2.25rem);
+  --step-4: clamp(2.1rem, 1.72rem + 2vw, 3rem);
+  --step-5: clamp(2.6rem, 1.95rem + 3.4vw, 4.25rem);
+  --line-tight: 1.12;
+  --line-body: 1.7;
+
+  /* Spacing scale */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 2.5rem;
+  --space-8: 3rem;
+  --space-9: 4rem;
+  --space-10: 5rem;
+  --space-11: 7rem;
+
+  /* Shape and depth */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-xl: 30px;
+  --radius-full: 999px;
+  --shadow-sm: 0 1px 2px rgba(20, 43, 74, 0.05), 0 4px 14px rgba(20, 43, 74, 0.04);
+  --shadow-md: 0 18px 45px rgba(20, 43, 74, 0.09);
+
+  /* Layout and motion */
+  --container: 1200px;
+  --container-narrow: 820px;
+  --header-height: 84px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration: 240ms;
+}

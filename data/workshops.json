@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "id": "personal-statements-scholarships",
+      "slug": "personal-statements-scholarships",
+      "title": "Global Workshop — Personal Statements & Scholarships",
+      "featuredPerson": "Lana Shaugney",
+      "featuredPersonRole": "Education Consultant",
+      "topics": [
+        "Personal statements",
+        "Scholarships",
+        "University opportunities",
+        "Educational guidance"
+      ],
+      "poster": "assets/WhatsApp%20Image%202026-11-19%20at%208.37.37%20PM.jpeg",
+      "posterAlt": "Global Workshop poster featuring Lana Shaugney, education consultant, with personal statements and scholarships topics.",
+      "date": "",
+      "duration": "",
+      "format": "",
+      "registrationUrl": "",
+      "status": "published",
+      "featured": true,
+      "sourceNote": "The original workshop poster references Oxford Comma. This website does not claim an official partnership with the University of Oxford."
+    }
+  ]
+}

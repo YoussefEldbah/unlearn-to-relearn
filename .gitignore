@@ -1,0 +1,15 @@
+# Reference-only colour assets — for internal reference, never displayed publicly.
+/assets/a70cdec0-e7ef-4459-9266-7feea395e9a3.jpg
+/assets/WhatsApp Image 2026-11-19 at 8.11.49 PM.jpeg
+/assets/WhatsApp Image 2026-11-19 at 8.12.22 PM.jpeg
+
+# Participant posters — keep unpublished until permission is confirmed.
+/assets/WhatsApp Image 2026-11-19 at 8.41.01 PM.jpeg
+/assets/WhatsApp Image 2026-11-19 at 8.41.01 PM (1).jpeg
+
+# Private working files should never enter a public repository.
+/private/
+/drafts/
+*.local
+.DS_Store
+Thumbs.db

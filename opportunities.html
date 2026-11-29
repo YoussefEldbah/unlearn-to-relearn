@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opportunities — UNlearn To RElearn</title>
+  <meta name="description" content="Search and filter approved educational opportunities by category, keyword and deadline on UNlearn To RElearn.">
+  <meta name="theme-color" content="#142B4A">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Opportunities — UNlearn To RElearn">
+  <meta property="og:description" content="Find scholarships, programs, competitions, fellowships, internships, courses and volunteering opportunities.">
+  <meta property="og:image" content="assets/optimized/logo-navy.webp">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Opportunities","isPartOf":{"@type":"WebSite","name":"UNlearn To RElearn"}}</script>
+  <script src="js/content.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/filters.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div id="site-header"></div>
+
+  <main id="main-content">
+    <header class="page-hero">
+      <div class="container">
+        <p class="eyebrow" data-text="pages.opportunities.eyebrow">Opportunities hub</p>
+        <h1 data-text="pages.opportunities.title">Find Your Next Opportunity.</h1>
+        <p class="lead" data-text="pages.opportunities.text">Search and filter educational opportunities by category and deadline. Only approved entries are published here.</p>
+      </div>
+    </header>
+
+    <section class="section" aria-label="Opportunity search">
+      <div class="container">
+        <h2 class="sr-only">Available opportunities</h2>
+        <div class="filter-bar" id="opportunity-filters">
+          <div class="filter-row">
+            <div class="search-field">
+              <svg class="icon" aria-hidden="true"><use href="assets/icons/sprite.svg#search"></use></svg>
+              <label class="sr-only" for="opportunity-search">Search opportunities</label>
+              <input id="opportunity-search" type="search" autocomplete="off" placeholder="Search by title, organization or keyword" data-placeholder="pages.opportunities.searchPlaceholder">
+            </div>
+            <label class="sr-only" for="opportunity-sort">Sort opportunities</label>
+            <select class="filter-select" id="opportunity-sort">
+              <option value="recent" data-text="pages.opportunities.sortRecent">Recently added</option>
+              <option value="deadline" data-text="pages.opportunities.sortDeadline">Deadline</option>
+            </select>
+            <button class="btn btn--outline btn--small" type="button" id="opportunity-reset"><span data-text="pages.opportunities.resetLabel">Reset filters</span></button>
+          </div>
+          <div class="chip-list" id="opportunity-chips" role="group" aria-label="Filter by category"></div>
+        </div>
+        <div class="results-meta">
+          <p id="opportunity-count" aria-live="polite">Loading opportunities…</p>
+        </div>
+        <div id="opportunity-results"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer" class="site-footer"></div>
+</body>
+</html>

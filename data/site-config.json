@@ -1,0 +1,313 @@
+{
+  "site": {
+    "name": "UNlearn To RElearn",
+    "founder": "Mariam Mahana",
+    "description": "A youth-driven educational and knowledge-sharing initiative helping young people discover opportunities, explore new perspectives and learn together across borders.",
+    "language": "en",
+    "direction": "ltr"
+  },
+  "navigation": [
+    { "label": "Home", "href": "index.html", "page": "index" },
+    { "label": "Opportunities", "href": "opportunities.html", "page": "opportunities" },
+    { "label": "Voices Without Borders", "href": "voices.html", "page": "voices" },
+    { "label": "Our Initiatives", "href": "initiatives.html", "page": "initiatives" },
+    { "label": "Resources", "href": "resources.html", "page": "resources" },
+    { "label": "About Us", "href": "about.html", "page": "about" },
+    { "label": "Join Us", "href": "join.html", "page": "join" }
+  ],
+  "home": {
+    "hero": {
+      "eyebrow": "Learn beyond boundaries",
+      "title": "Unlearn Limits. Relearn Possibilities.",
+      "text": "Discover opportunities, explore new perspectives, and connect with a generation of young people ready to learn, grow, and create meaningful change.",
+      "primaryLabel": "Explore Opportunities",
+      "primaryHref": "opportunities.html",
+      "secondaryLabel": "Discover Our Mission",
+      "secondaryHref": "about.html"
+    },
+    "about": {
+      "eyebrow": "About the initiative",
+      "title": "A New Way to Learn, Connect, and Grow.",
+      "text": "UNlearn To RElearn is a youth-driven educational and knowledge-sharing initiative. We bring educational opportunities, practical resources, youth experiences and global perspectives into one place so that young people can learn beyond the limits of their immediate surroundings. The platform is growing step by step: every opportunity, story and workshop is published only when the information is ready to share.",
+      "points": [
+        { "title": "Opportunities with context", "text": "Browse learning paths by category, location and deadline when entries are confirmed." },
+        { "title": "Perspectives from everywhere", "text": "Learn from young people and educational experiences in different countries." },
+        { "title": "Knowledge that travels", "text": "Workshops, guides and community activities turn shared knowledge into action." }
+      ],
+      "ctaLabel": "About the initiative",
+      "ctaHref": "about.html"
+    },
+    "categories": {
+      "eyebrow": "Explore by path",
+      "title": "Your Next Opportunity Starts Here.",
+      "text": "Choose a path to explore. Each category opens the Opportunities hub with that filter already applied.",
+      "items": [
+        { "id": "scholarships", "label": "Scholarships", "icon": "graduation-cap" },
+        { "id": "international-programs", "label": "International Programs", "icon": "globe" },
+        { "id": "competitions", "label": "Competitions", "icon": "trophy" },
+        { "id": "fellowships", "label": "Fellowships", "icon": "award" },
+        { "id": "internships", "label": "Internships", "icon": "briefcase" },
+        { "id": "online-courses", "label": "Online Courses", "icon": "laptop" },
+        { "id": "volunteering", "label": "Volunteering Opportunities", "icon": "heart" }
+      ],
+      "actionLabel": "Browse all"
+    },
+    "featured": {
+      "eyebrow": "Handpicked for you",
+      "title": "Featured Opportunities",
+      "text": "A small selection of approved opportunities. New entries are added as they are confirmed.",
+      "emptyTitle": "Opportunities are being prepared",
+      "emptyText": "Approved opportunities will appear here once they are ready to publish. You can still explore the categories above to see what the hub will offer.",
+      "viewAllLabel": "View all opportunities"
+    },
+    "voices": {
+      "eyebrow": "Voices Without Borders",
+      "title": "Different Voices. Shared Possibilities.",
+      "text": "Learning is not limited to classrooms. Through Voices Without Borders, the platform will share experiences and perspectives from young people in different countries. Individual stories are being arranged, and participant images will only be published with permission.",
+      "noteTitle": "Stories are being prepared",
+      "noteText": "No participant stories are published yet. We are arranging contributions and publication permissions before anything is shared.",
+      "ctaLabel": "Explore Stories",
+      "ctaHref": "voices.html"
+    },
+    "initiatives": {
+      "eyebrow": "Our initiatives",
+      "title": "Turning Ideas Into Action.",
+      "text": "From global workshops to educational and community activities, our initiatives turn shared knowledge into practical learning experiences. Detailed information is published when the project is ready to share.",
+      "list": [
+        { "title": "HERizon", "text": "Project details will be added when the official description is confirmed." },
+        { "title": "Global Workshops", "text": "Sessions focused on personal statements, scholarships and university opportunities." },
+        { "title": "Educational Activities", "text": "Learning activities will be listed here as they are confirmed." },
+        { "title": "Community Initiatives", "text": "Community projects and ways to take part will be shared when ready." }
+      ],
+      "ctaLabel": "See our initiatives",
+      "ctaHref": "initiatives.html"
+    },
+    "workshop": {
+      "eyebrow": "Workshop spotlight",
+      "title": "Global Workshop — Personal Statements & Scholarships",
+      "person": "Lana Shaugney",
+      "personRole": "Education Consultant",
+      "text": "An available Global Workshop poster introduces a session on personal statements, scholarships and university opportunities. Topic details below are taken from that poster; dates, duration and outcomes have not been confirmed.",
+      "topics": [
+        "Personal statements",
+        "Scholarships",
+        "University opportunities",
+        "Educational guidance"
+      ],
+      "note": "The original workshop poster also references Oxford Comma. This website does not claim an official partnership with the University of Oxford.",
+      "poster": "assets/WhatsApp%20Image%202026-11-19%20at%208.37.37%20PM.jpeg",
+      "posterAlt": "Global Workshop poster featuring Lana Shaugney, education consultant, with personal statements and scholarships topics.",
+      "ctaLabel": "View workshop details",
+      "ctaHref": "initiative-details.html?id=global-workshops"
+    },
+    "community": {
+      "eyebrow": "A global learning community",
+      "title": "Learning Has No Borders.",
+      "text": "Knowledge travels further when it is shared. Connect across countries and cultures through opportunities, workshops and stories, and help build a community where young people learn from one another.",
+      "points": [
+        "Discover educational paths beyond your surroundings",
+        "Exchange perspectives across countries and cultures",
+        "Contribute knowledge, opportunities and ideas"
+      ]
+    },
+    "how": {
+      "eyebrow": "How it works",
+      "title": "Three Ways to Take Part.",
+      "text": "The platform is designed to make learning easy to find, connect and share.",
+      "steps": [
+        {
+          "number": "01",
+          "title": "Discover",
+          "text": "Explore educational opportunities, useful resources, and new possibilities.",
+          "icon": "compass"
+        },
+        {
+          "number": "02",
+          "title": "Connect",
+          "text": "Learn from different experiences and perspectives across borders.",
+          "icon": "users"
+        },
+        {
+          "number": "03",
+          "title": "Contribute",
+          "text": "Share knowledge, educational opportunities, ideas, and personal experiences.",
+          "icon": "hands"
+        }
+      ]
+    },
+    "founder": {
+      "eyebrow": "Founder",
+      "title": "Meet the Founder",
+      "name": "Mariam Mahana",
+      "role": "Founder of UNlearn To RElearn",
+      "text": "The founder portrait, biography and personal message will be added here when the official content is provided."
+    },
+    "cta": {
+      "eyebrow": "Join the movement",
+      "title": "Your Perspective Matters.",
+      "text": "Be part of a community that believes in learning together, sharing opportunities, and creating meaningful change.",
+      "primaryLabel": "Join Our Community",
+      "primaryHref": "join.html",
+      "secondaryLabel": "Share Your Story",
+      "secondaryHref": "join.html#share-your-story"
+    }
+  },
+  "pages": {
+    "opportunities": {
+      "eyebrow": "Opportunities hub",
+      "title": "Find Your Next Opportunity.",
+      "text": "Search and filter educational opportunities by category and deadline. Only approved entries are published here.",
+      "searchPlaceholder": "Search by title, organization or keyword",
+      "sortLabel": "Sort by",
+      "sortRecent": "Recently added",
+      "sortDeadline": "Deadline",
+      "resetLabel": "Reset filters",
+      "allLabel": "All categories",
+      "countLabel": "opportunities found",
+      "emptyTitle": "No opportunities published yet",
+      "emptyText": "Approved opportunities will appear here as soon as they are ready. Please check back later.",
+      "filteredEmptyTitle": "No matching opportunities",
+      "filteredEmptyText": "Try a different search term, category or sorting option."
+    },
+    "voices": {
+      "eyebrow": "International stories",
+      "title": "Voices Without Borders",
+      "text": "Discover perspectives, experiences, and stories that remind us how much we can learn from one another.",
+      "introTitle": "Why this section exists",
+      "introText": "A single experience can open a path for someone else. This section is being prepared to share learning journeys from young people in different countries, with clear permission and careful editing before publication.",
+      "noteTitle": "No stories published yet",
+      "noteText": "Individual contributions and publication permissions are still being arranged. No participant images or personal information are published at this stage.",
+      "futureTitle": "What story entries will include",
+      "futurePoints": [
+        "Participant name and country, with permission",
+        "Story title, introduction and full text",
+        "Cover and related images, only when approved",
+        "Publication date and status"
+      ],
+      "ctaLabel": "Share your story later",
+      "ctaHref": "join.html#share-your-story",
+      "emptyTitle": "Stories are on their way",
+      "emptyText": "Once the first stories are approved, they will appear here.",
+      "missingTitle": "Story not available",
+      "missingText": "This story is not published. Browse the Voices Without Borders page for the latest updates."
+    },
+    "initiatives": {
+      "eyebrow": "What we do",
+      "title": "Our Initiatives",
+      "text": "A home for workshops, educational activities and community projects. Each initiative is published with verified information only.",
+      "featuredLabel": "Available now",
+      "plannedTitle": "Prepared for future content",
+      "plannedText": "These initiative pages are reserved for official details. Nothing is presented as confirmed until the information is supplied.",
+      "planned": [
+        { "id": "herizon", "title": "HERizon", "text": "The official purpose and objectives will be added when confirmed.", "icon": "sparkles" },
+        { "id": "educational-activities", "title": "Educational Activities", "text": "Details of current activities will be shared as they are confirmed.", "icon": "book" },
+        { "id": "community-initiatives", "title": "Community Initiatives", "text": "Community projects and participation details will be added when ready.", "icon": "users" }
+      ],
+      "eventsTitle": "Upcoming Events",
+      "eventsText": "Confirmed workshops and community events will be listed here.",
+      "emptyTitle": "No upcoming events confirmed",
+      "emptyText": "Events will appear here once dates and links are confirmed.",
+      "missingTitle": "Initiative not available",
+      "missingText": "This initiative has not been published. Browse our initiatives for available content."
+    },
+    "resources": {
+      "eyebrow": "Knowledge library",
+      "title": "Resources",
+      "text": "A growing library of educational articles, guides and useful links. Entries are added here only after approval.",
+      "searchPlaceholder": "Search resources by title or topic",
+      "allLabel": "All resources",
+      "countLabel": "resources found",
+      "emptyTitle": "Resources are being prepared",
+      "emptyText": "Approved guides and articles will appear here. Please check back as the library grows.",
+      "filteredEmptyTitle": "No matching resources",
+      "filteredEmptyText": "Try a different search term or category.",
+      "categories": [
+        { "id": "educational-articles", "label": "Educational Articles" },
+        { "id": "scholarship-guides", "label": "Scholarship Guides" },
+        { "id": "application-guides", "label": "Application Guides" },
+        { "id": "personal-statement-resources", "label": "Personal Statement Resources" },
+        { "id": "learning-resources", "label": "Learning Resources" },
+        { "id": "useful-links", "label": "Useful Educational Links" }
+      ],
+      "missingTitle": "Article not available",
+      "missingText": "This article is not published. Browse the Resources page for available content."
+    },
+    "about": {
+      "eyebrow": "About us",
+      "title": "About UNlearn To RElearn",
+      "text": "A youth-driven initiative connecting education, opportunity and perspective.",
+      "overviewTitle": "Who we are",
+      "overviewText": "UNlearn To RElearn is a youth-driven educational and knowledge-sharing initiative. It helps young people discover educational opportunities, explore international experiences, access resources, develop new perspectives and take part in a global learning community.",
+      "directionTitle": "Our direction",
+      "directionText": "We want young people to be able to find learning opportunities, understand different educational paths and take part in a shared conversation about learning across borders. This is a provisional summary based on the project brief; the official vision and mission will be published when confirmed.",
+      "objectivesTitle": "What we work toward",
+      "objectives": [
+        "Share educational opportunities with young people",
+        "Make educational resources easier to find and use",
+        "Create space for youth perspectives from different countries",
+        "Support workshops, educational activities and community initiatives"
+      ],
+      "founderTitle": "Founder",
+      "founderText": "UNlearn To RElearn was founded by Mariam Mahana. The official founding story, biography and portrait will be added here when provided.",
+      "futureTitle": "Looking ahead",
+      "futureText": "The platform will grow as content is approved: more opportunities, stories, workshops and educational resources can be added through structured content files without rebuilding the website."
+    },
+    "join": {
+      "eyebrow": "Join us",
+      "title": "Be Part of Something Meaningful.",
+      "text": "There are several ways to take part as the platform grows. Choose the path that fits you, and check back for the submission link when it is available.",
+      "shareHeading": "Share Your Story",
+      "contributionTitle": "Ways to contribute",
+      "submissionTitle": "Submissions are coming soon",
+      "submissionText": "Online submission links will be added here when available. Submissions will be reviewed before any content is published, and unapproved material will not appear on the website. No form is active on this page yet.",
+      "faqTitle": "Frequently asked questions",
+      "faqText": "A few short answers about the initiative and how content is handled."
+    }
+  },
+  "contribution": {
+    "types": [
+      { "id": "volunteer", "title": "Become a Volunteer", "text": "Help with educational activities, community work and future workshops when opportunities are announced.", "icon": "heart" },
+      { "id": "share-your-story", "title": "Share Your Story", "text": "Contribute a learning experience or international perspective for a future Voices Without Borders entry.", "icon": "quote" },
+      { "id": "submit-opportunity", "title": "Submit an Educational Opportunity", "text": "Suggest a scholarship, program or resource so that more young people can find it.", "icon": "graduation-cap" },
+      { "id": "contribute-article", "title": "Contribute an Article", "text": "Write an educational guide, article or resource for the knowledge library.", "icon": "file-text" },
+      { "id": "suggest-initiative", "title": "Suggest an Initiative", "text": "Share an idea for a workshop or community project that could help others learn.", "icon": "lightbulb" }
+    ]
+  },
+  "footer": {
+    "description": "A youth-driven educational and knowledge-sharing initiative helping young people learn beyond boundaries.",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          { "label": "Home", "href": "index.html" },
+          { "label": "Opportunities", "href": "opportunities.html" },
+          { "label": "Voices Without Borders", "href": "voices.html" },
+          { "label": "Our Initiatives", "href": "initiatives.html" },
+          { "label": "Resources", "href": "resources.html" }
+        ]
+      },
+      {
+        "title": "Opportunity categories",
+        "links": [
+          { "label": "Scholarships", "href": "opportunities.html?category=scholarships" },
+          { "label": "International Programs", "href": "opportunities.html?category=international-programs" },
+          { "label": "Competitions", "href": "opportunities.html?category=competitions" },
+          { "label": "Fellowships", "href": "opportunities.html?category=fellowships" },
+          { "label": "Internships", "href": "opportunities.html?category=internships" },
+          { "label": "Online Courses", "href": "opportunities.html?category=online-courses" },
+          { "label": "Volunteering Opportunities", "href": "opportunities.html?category=volunteering" }
+        ]
+      },
+      {
+        "title": "Community",
+        "links": [
+          { "label": "About Us", "href": "about.html" },
+          { "label": "Join Us", "href": "join.html" },
+          { "label": "Share Your Story", "href": "join.html#share-your-story" }
+        ]
+      }
+    ],
+    "founderLabel": "Founded by Mariam Mahana",
+    "copyrightPrefix": "©"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "id": "global-workshops",
+      "slug": "global-workshops",
+      "title": "Global Workshops",
+      "shortDescription": "A workshop series focused on personal statements, scholarships, university opportunities and educational guidance.",
+      "fullDescription": [
+        "Global Workshops are an educational activity of UNlearn To RElearn. The available workshop material focuses on writing personal statements, finding scholarships, exploring university opportunities and receiving educational guidance.",
+        "The first published poster features Lana Shaugney, described on the poster as an education consultant. Further details such as dates, format and registration are not published until they are confirmed."
+      ],
+      "objectives": [
+        "Introduce practical guidance on personal statements",
+        "Explain how to explore scholarship opportunities",
+        "Share information about university opportunities",
+        "Support educational guidance for young learners"
+      ],
+      "coverImage": "assets/WhatsApp%20Image%202026-11-19%20at%208.37.37%20PM.jpeg",
+      "coverImageAlt": "Global Workshop poster featuring Lana Shaugney, education consultant, with personal statements and scholarships topics.",
+      "gallery": [
+        {
+          "src": "assets/WhatsApp%20Image%202026-11-19%20at%208.37.37%20PM.jpeg",
+          "alt": "Full Global Workshop poster with personal statements and scholarships information."
+        }
+      ],
+      "date": "",
+      "status": "published",
+      "featured": true,
+      "relatedActivities": [],
+      "sourceNote": "The original workshop poster references Oxford Comma. This website does not claim an official partnership with the University of Oxford.",
+      "lastUpdated": ""
+    }
+  ]
+}

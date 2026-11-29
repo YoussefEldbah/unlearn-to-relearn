@@ -1,0 +1,29 @@
+{
+  "items": [
+    {
+      "id": "what-is-utr",
+      "question": "What is UNlearn To RElearn?",
+      "answer": "It is a youth-driven educational and knowledge-sharing initiative that helps young people discover educational opportunities, explore international experiences, access resources and learn from one another."
+    },
+    {
+      "id": "find-opportunities",
+      "question": "How can I discover opportunities?",
+      "answer": "Visit the Opportunities hub to browse by category, search by keyword and sort by date. Approved opportunities are added there as they are confirmed."
+    },
+    {
+      "id": "share-story",
+      "question": "Can I share my own story?",
+      "answer": "We welcome future contributions for Voices Without Borders. The options for sharing a story are listed on the Join Us page, and submission details will be added when the external form link is available."
+    },
+    {
+      "id": "contribute",
+      "question": "How can I contribute?",
+      "answer": "You can volunteer, share a story, submit an educational opportunity, contribute an article or suggest an initiative. Each option is described on the Join Us page."
+    },
+    {
+      "id": "review",
+      "question": "How are submissions reviewed?",
+      "answer": "Content is reviewed by the founder before it is published on the website. Unapproved submissions are not published."
+    }
+  ]
+}
