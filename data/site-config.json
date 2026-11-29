@@ -308,6 +308,14 @@
       }
     ],
     "founderLabel": "Founded by Mariam Mahana",
-    "copyrightPrefix": "©"
+    "copyrightPrefix": "©",
+    "social": [
+      {
+        "label": "Instagram",
+        "handle": "@unlearn_to_relearn_global",
+        "href": "https://www.instagram.com/unlearn_to_relearn_global",
+        "icon": "instagram"
+      }
+    ]
   }
 }

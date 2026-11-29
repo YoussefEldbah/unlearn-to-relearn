@@ -140,9 +140,25 @@
     const brand = UTR.el('a', { class: 'brand', href: 'index.html', 'aria-label': 'UNlearn To RElearn — Home' }, [
       UTR.el('img', { class: 'brand-logo', src: 'assets/optimized/logo-navy.webp', alt: '', width: '1200', height: '565' })
     ]);
+    const socialItems = Array.isArray(footer.social) ? footer.social.filter(function (item) {
+      return item && item.href;
+    }) : [];
+    const socialList = socialItems.length ? UTR.el('div', { class: 'footer-social' }, socialItems.map(function (item) {
+      return UTR.el('a', {
+        class: 'footer-social-link',
+        href: item.href,
+        target: '_blank',
+        rel: 'noopener noreferrer',
+        'aria-label': (item.label || 'Social link') + (item.handle ? ' (' + item.handle + ')' : '')
+      }, [
+        item.icon ? UTR.icon(item.icon) : null,
+        UTR.el('span', { text: item.handle || item.label || 'Follow us' })
+      ]);
+    })) : null;
     const brandCol = UTR.el('div', { class: 'footer-brand' }, [
       brand,
-      UTR.el('p', { text: footer.description || 'A youth-driven educational and knowledge-sharing initiative.' })
+      UTR.el('p', { text: footer.description || 'A youth-driven educational and knowledge-sharing initiative.' }),
+      socialList
     ]);
 
     const grid = UTR.el('div', { class: 'footer-grid' }, [brandCol]);
