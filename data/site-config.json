@@ -45,7 +45,6 @@
         { "id": "scholarships", "label": "Scholarships", "icon": "graduation-cap" },
         { "id": "international-programs", "label": "International Programs", "icon": "globe" },
         { "id": "competitions", "label": "Competitions", "icon": "trophy" },
-        { "id": "fellowships", "label": "Fellowships", "icon": "award" },
         { "id": "internships", "label": "Internships", "icon": "briefcase" },
         { "id": "online-courses", "label": "Online Courses", "icon": "laptop" },
         { "id": "volunteering", "label": "Volunteering Opportunities", "icon": "heart" }
@@ -74,10 +73,10 @@
       "title": "Turning Ideas Into Action.",
       "text": "From global workshops to educational and community activities, our initiatives turn shared knowledge into practical learning experiences. Detailed information is published when the project is ready to share.",
       "list": [
-        { "title": "HERizon", "text": "Empowering Girls — further project details will be added when confirmed." },
-        { "title": "Global Workshops", "text": "Sessions focused on personal statements, scholarships and university opportunities." },
-        { "title": "Educational Activities", "text": "Learning activities will be listed here as they are confirmed." },
-        { "title": "Community Initiatives", "text": "Community projects and ways to take part will be shared when ready." }
+        { "title": "HERizon", "text": "Empowering Girls. Challenging Barriers. Expanding Horizons — promoting girls' education, women's rights, and equal opportunities." },
+        { "title": "Global & Online Workshops", "text": "Sessions focused on personal statements, scholarships, and university opportunities." },
+        { "title": "School & Community Workshops", "text": "In-person workshops at local schools introducing students to academic opportunities and critical thinking." },
+        { "title": "Community Initiatives", "text": "Youth-led projects and cross-cultural exchange empowering young learners." }
       ],
       "ctaLabel": "See our initiatives",
       "ctaHref": "initiatives.html"
@@ -140,7 +139,10 @@
       "title": "Meet the Founder",
       "name": "Mariam Mahana",
       "role": "Founder of UNlearn To RElearn",
-      "text": "From a single classroom in a rural village in Egypt to global stages — rewriting the future of underserved youth by breaking educational isolation."
+      "photo": "assets/optimized/founder-mariam.jpg",
+      "photoAlt": "Mariam Mahana, Founder of UNlearn To RElearn",
+      "text": "Mariam Mahana is an Egyptian student from Fowa, Kafr El-Sheikh, and the founder of UNlearn To RElearn. Her journey began with a realization that many talented students in underserved communities are unaware of the academic opportunities available to them — inspiring her to turn access to knowledge into access to possibility.",
+      "interests": "Computer science, artificial intelligence, technology, mathematics, history, and social issues."
     },
     "cta": {
       "eyebrow": "Join the movement",
@@ -199,9 +201,8 @@
       "plannedTitle": "Prepared for future content",
       "plannedText": "These initiative pages are reserved for official details. Nothing is presented as confirmed until the information is supplied.",
       "planned": [
-        { "id": "herizon", "title": "HERizon", "text": "Empowering Girls. Further official program details and objectives will be added when confirmed.", "icon": "sparkles" },
-        { "id": "educational-activities", "title": "Educational Activities", "text": "Details of current activities will be shared as they are confirmed.", "icon": "book" },
-        { "id": "community-initiatives", "title": "Community Initiatives", "text": "Community projects and participation details will be added when ready.", "icon": "users" }
+        { "id": "educational-activities", "title": "Educational Activities", "text": "Additional workshops and learning activities will be shared as they are confirmed.", "icon": "book" },
+        { "id": "community-initiatives", "title": "Community Initiatives", "text": "More community projects and participation details will be added when ready.", "icon": "users" }
       ],
       "eventsTitle": "Upcoming Events",
       "eventsText": "Confirmed workshops and community events will be listed here.",
@@ -234,23 +235,23 @@
     },
     "about": {
       "eyebrow": "About us",
-      "title": "About UNlearn To RElearn",
-      "text": "A youth-driven initiative connecting education, opportunity and perspective.",
-      "overviewTitle": "Who we are",
-      "overviewText": "UNlearn To RElearn is a youth-driven educational and knowledge-sharing initiative. It helps young people discover educational opportunities, explore international experiences, access resources, develop new perspectives and take part in a global learning community.",
-      "directionTitle": "Our direction",
-      "directionText": "We want young people to be able to find learning opportunities, understand different educational paths and take part in a shared conversation about learning across borders. This is a provisional summary based on the project brief; the official vision and mission will be published when confirmed.",
+      "title": "The Story Behind UNlearn To RElearn",
+      "text": "Access to opportunity begins with access to knowledge.",
+      "overviewTitle": "Our Story",
+      "overviewText": "Growing up in Fowa, a town in Kafr El-Sheikh, Egypt, Mariam Mahana noticed that many students were unaware of scholarships, international programs, competitions, and free online courses. Rather than keeping these resources to herself, she started educational workshops at local schools — expanding to other schools, youth organizations, and cross-cultural connections to help young people research, think critically, and challenge limitations created by lack of information.",
+      "directionTitle": "Our Vision & Mission",
+      "directionText": "Vision: A world where every young person, regardless of their background or circumstances, has equal access to knowledge, educational opportunities, and the resources needed to shape their future. Mission: Bridging the gap between young people and educational opportunities through workshops, opportunity sharing, practical guidance, youth-led projects, and cross-cultural exchange.",
       "objectivesTitle": "What we work toward",
       "objectives": [
-        "Share educational opportunities with young people",
-        "Make educational resources easier to find and use",
-        "Create space for youth perspectives from different countries",
-        "Support workshops, educational activities and community initiatives"
+        "Make scholarships, programs, competitions, and free courses accessible to all young people",
+        "Help students learn how to research, think critically, and express themselves",
+        "Connect young people across borders to exchange experiences and perspectives",
+        "Empower underserved communities through local school workshops and initiatives like HERizon"
       ],
-      "founderTitle": "Founder",
-      "founderText": "UNlearn To RElearn was founded by Mariam Mahana — from a single classroom in a rural village in Egypt to global stages, working to break educational isolation and expand opportunities for underserved youth.",
+      "founderTitle": "About the Founder — Mariam Mahana",
+      "founderText": "Mariam Mahana is an Egyptian student and the founder of UNlearn To RElearn. Her interests include computer science, artificial intelligence, technology, mathematics, history, and social issues. She believes education is not simply about academic achievement, but about developing the ability to question, think independently, and contribute meaningfully to society.",
       "futureTitle": "Looking ahead",
-      "futureText": "The platform will grow as content is approved: more opportunities, stories, workshops and educational resources can be added through structured content files without rebuilding the website."
+      "futureText": "The platform continues to grow as new opportunities, stories, workshops, and educational resources are verified and added."
     },
     "join": {
       "eyebrow": "Join us",
@@ -292,7 +293,6 @@
           { "label": "Scholarships", "href": "opportunities.html?category=scholarships" },
           { "label": "International Programs", "href": "opportunities.html?category=international-programs" },
           { "label": "Competitions", "href": "opportunities.html?category=competitions" },
-          { "label": "Fellowships", "href": "opportunities.html?category=fellowships" },
           { "label": "Internships", "href": "opportunities.html?category=internships" },
           { "label": "Online Courses", "href": "opportunities.html?category=online-courses" },
           { "label": "Volunteering Opportunities", "href": "opportunities.html?category=volunteering" }

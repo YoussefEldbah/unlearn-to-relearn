@@ -7,7 +7,15 @@
 /assets/WhatsApp Image 2026-11-19 at 8.41.01 PM.jpeg
 /assets/WhatsApp Image 2026-11-19 at 8.41.01 PM (1).jpeg
 
-# Private working files should never enter a public repository.
+# Private working files and saved webpage dumps should never enter a public repository.
+/assets/*_files/
+/assets/*.html
+/assets/image copy.png
+/assets/صورتي.jpg
+/assets/ندوه1.jpg
+/assets/م4.jpg
+/assets/image.png
+/assets/MAIN.jpg
 /private/
 /drafts/
 *.local

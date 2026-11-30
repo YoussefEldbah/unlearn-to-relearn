@@ -193,25 +193,66 @@
   }
 
   function opportunityCard(item, labels) {
-    const category = (labels && labels[item.category]) || item.category || '';
+    const category = (labels && labels[item.category]) || item.categoryLabel || item.category || 'Opportunity';
     const deadline = item.applicationDeadline || item.deadline || '';
     const past = isPast(deadline);
     const card = el('article', { class: 'card reveal' });
+
+    const media = el('div', { class: 'opp-card__media' }, [
+      item.coverImage
+        ? el('img', {
+            class: 'card__image',
+            src: item.coverImage,
+            alt: item.coverImageAlt || item.title || '',
+            loading: 'lazy',
+            decoding: 'async'
+          })
+        : el('div', { class: 'opp-card__icon-banner', 'aria-hidden': 'true' }, [
+            icon(item.category === 'volunteering' ? 'heart' : item.category === 'internships' ? 'briefcase' : 'graduation-cap')
+          ]),
+      el('span', { class: 'badge opp-card__badge' + (past ? ' badge--muted' : ''), text: category })
+    ]);
+    card.appendChild(media);
+
+    const specs = [
+      { label: 'Organizer', value: item.organization },
+      { label: 'Eligible age', value: item.ageRange },
+      { label: 'Eligibility', value: item.country },
+      { label: 'Format', value: item.format },
+      { label: 'Funding', value: item.funding },
+      { label: 'Deadline', value: deadline ? (past ? 'Passed: ' : '') + formatDate(deadline) : '' }
+    ].filter(function (row) { return Boolean(row.value); });
+
+    const specList = specs.length ? el('ul', { class: 'opp-spec-list' }, specs.map(function (row) {
+      return el('li', {}, [
+        el('strong', { text: row.label + ':' }),
+        el('span', { text: row.value })
+      ]);
+    })) : null;
+
+    const actions = el('div', { class: 'opp-card__actions' }, [
+      item.officialUrl ? el('a', {
+        class: 'text-link',
+        href: item.officialUrl,
+        target: '_blank',
+        rel: 'noopener noreferrer'
+      }, ['Official Website', icon('external-link')]) : el('span'),
+      el('a', {
+        class: 'btn btn--outline btn--small',
+        href: 'opportunity-details.html?id=' + slugOf(item)
+      }, ['View Details', icon('arrow-right')])
+    ]);
+
     const body = el('div', { class: 'card__body' }, [
-      el('span', { class: 'badge' + (past ? ' badge--muted' : ''), text: category || 'Opportunity' }),
       el('h3', { class: 'card__title', text: item.title || 'Untitled opportunity' }),
-      item.organization ? el('p', { class: 'text-muted', text: item.organization }) : null,
+      item.organization || item.funding ? el('p', {
+        class: 'opp-card__sub',
+        text: [item.organization, item.funding].filter(Boolean).join(' · ')
+      }) : null,
       item.shortDescription || item.description ? el('p', { class: 'card__text', text: item.shortDescription || item.description }) : null,
-      metaLine([
-        { icon: 'map-pin', value: [item.country, item.location].filter(Boolean).join(' — ') },
-        { icon: 'calendar', value: deadline ? (past ? 'Deadline passed: ' : 'Deadline: ') + formatDate(deadline) : '' }
-      ]),
-      el('div', { class: 'card__footer' }, [
-        el('a', {
-          class: 'btn btn--outline btn--small',
-          href: 'opportunity-details.html?id=' + slugOf(item)
-        }, ['View Details', icon('arrow-right')])
-      ])
+      specList,
+      item.lastUpdated ? el('p', { class: 'opp-card__verified', text: 'Last verified: ' + formatDate(item.lastUpdated) }) : null,
+      actions
     ]);
     card.appendChild(body);
     return card;

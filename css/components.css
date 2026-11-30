@@ -30,14 +30,14 @@
 .btn .icon { width: 17px; height: 17px; }
 .btn:hover { transform: translateY(-2px); }
 .btn:active { transform: translateY(0); }
-.btn--primary { background: var(--navy); color: var(--white); }
-.btn--primary:hover { background: var(--navy-secondary); }
-.btn--accent { background: var(--teal-dark); color: var(--white); }
-.btn--accent:hover { background: #175C55; }
-.btn--outline { border-color: var(--navy); color: var(--navy); background: transparent; }
-.btn--outline:hover { background: var(--navy); color: var(--white); }
-.btn--light { background: var(--white); color: var(--navy); }
-.btn--light:hover { background: var(--mint-light); }
+.btn--primary { background: var(--blue); color: var(--white); }
+.btn--primary:hover { background: var(--blue-dark); }
+.btn--accent { background: var(--yellow); color: var(--navy); border-color: rgba(11, 22, 51, 0.12); }
+.btn--accent:hover { background: #D9F200; }
+.btn--outline { border-color: var(--blue); color: var(--blue); background: transparent; }
+.btn--outline:hover { background: var(--blue); color: var(--white); }
+.btn--light { background: var(--yellow); color: var(--navy); }
+.btn--light:hover { background: var(--yellow-soft); }
 .btn--ghost-light { border-color: rgba(255, 255, 255, 0.45); color: var(--white); background: transparent; }
 .btn--ghost-light:hover { background: rgba(255, 255, 255, 0.12); }
 .btn--nav { min-height: 42px; padding: 0.55rem 1.1rem; font-size: 0.88rem; }
@@ -149,15 +149,115 @@
   align-items: center;
   gap: 0.35rem;
   width: fit-content;
-  padding: 0.25rem 0.7rem;
-  background: var(--mint-soft);
-  color: var(--teal-dark);
+  padding: 0.25rem 0.72rem;
+  background: var(--yellow);
+  color: var(--navy);
   border-radius: var(--radius-full);
   font-size: 0.76rem;
   font-weight: 700;
   letter-spacing: 0.02em;
 }
-.badge--navy { background: #E8EEF5; color: var(--navy); }
+.badge--navy { background: var(--mint-soft); color: var(--blue); }
+
+/* Opportunity spec cards */
+.opp-card__media {
+  position: relative;
+  overflow: hidden;
+  background: var(--mint-light);
+  border-bottom: 1px solid var(--border);
+}
+.opp-card__media .card__image {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+.opp-card__icon-banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--blue) 100%);
+  color: var(--yellow);
+}
+.opp-card__icon-banner .icon { width: 48px; height: 48px; }
+.opp-card__badge {
+  position: absolute;
+  left: var(--space-4);
+  bottom: var(--space-3);
+  box-shadow: 0 4px 12px rgba(11, 22, 51, 0.18);
+}
+.opp-card__sub {
+  margin: -0.25rem 0 0;
+  color: var(--blue);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.opp-spec-list {
+  display: grid;
+  gap: 0.45rem;
+  margin: var(--space-2) 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--step--1);
+}
+.opp-spec-list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding-bottom: 0.4rem;
+  border-bottom: 1px dashed var(--border);
+}
+.opp-spec-list li:last-child { border-bottom: 0; padding-bottom: 0; }
+.opp-spec-list strong {
+  color: var(--navy);
+  font-weight: 600;
+  flex-shrink: 0;
+}
+.opp-spec-list span {
+  color: var(--text-secondary);
+  text-align: right;
+}
+.opp-card__verified {
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 0.78rem;
+}
+.opp-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-2);
+  margin-top: auto;
+  padding-top: var(--space-3);
+  border-top: 1px solid var(--border);
+}
+
+/* Founder portrait layout */
+.founder-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 260px) minmax(0, 1fr);
+  gap: clamp(1.5rem, 3.5vw, 3rem);
+  align-items: center;
+}
+.founder-portrait-wrap {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 3px solid var(--blue);
+  box-shadow: 10px 10px 0 var(--yellow);
+  background: var(--mint-light);
+}
+.founder-portrait-wrap img {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  object-position: top center;
+}
+@media (max-width: 720px) {
+  .founder-layout { grid-template-columns: minmax(0, 1fr); }
+  .founder-portrait-wrap { max-width: 240px; }
+}
 .badge--muted { background: #F1F5F9; color: var(--text-secondary); }
 
 /* Filter toolbar */

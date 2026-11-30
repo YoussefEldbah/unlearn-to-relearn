@@ -1,19 +1,53 @@
 {
   "items": [
     {
+      "id": "herizon",
+      "slug": "herizon",
+      "title": "HERizon — Empowering Girls",
+      "shortDescription": "Empowering Girls. Challenging Barriers. Expanding Horizons. A youth-led initiative promoting girls' education, women's rights, and equal opportunities.",
+      "fullDescription": [
+        "HERizon is a youth-led initiative under UNlearn To RElearn, dedicated to promoting girls' education, women's rights, and equal opportunities.",
+        "The project aims to create awareness about the social and educational barriers that prevent girls and young women from accessing opportunities, developing their potential, and participating fully in their communities.",
+        "We believe that empowering girls requires more than supporting girls themselves. It also requires engaging the wider community, including boys and young men, in meaningful conversations about equality, respect, education, and shared responsibility.",
+        "Through awareness activities, educational discussions, workshops, and youth participation, HERizon seeks to create spaces where young people can exchange perspectives, question assumptions, and become active contributors to positive social change.",
+        "Our Vision: A society where girls and young women can pursue education, explore opportunities, make their own choices, and participate in shaping their futures without being limited by gender-based barriers."
+      ],
+      "objectives": [
+        "Girls' Education and Equal Access to Learning",
+        "Women's Rights and Equal Opportunities",
+        "Challenging Social Barriers and Stereotypes",
+        "Youth Awareness and Community Engagement",
+        "Encouraging Dialogue and Mutual Understanding"
+      ],
+      "coverImage": "assets/optimized/herizon-main.jpg",
+      "coverImageAlt": "HERizon — Empowering Girls initiative",
+      "gallery": [
+        {
+          "src": "assets/optimized/herizon-main.jpg",
+          "alt": "HERizon — Empowering Girls. Challenging Barriers. Expanding Horizons."
+        }
+      ],
+      "date": "",
+      "status": "published",
+      "featured": true,
+      "relatedActivities": [],
+      "sourceNote": "HERizon is a youth-led initiative under UNlearn To RElearn.",
+      "lastUpdated": "2026-11-29"
+    },
+    {
       "id": "global-workshops",
       "slug": "global-workshops",
-      "title": "Global Workshops",
-      "shortDescription": "A workshop series focused on personal statements, scholarships, university opportunities and educational guidance.",
+      "title": "Global & Online Workshops",
+      "shortDescription": "Online and international workshops focused on personal statements, scholarships, university opportunities, and educational guidance.",
       "fullDescription": [
         "Global Workshops are an educational activity of UNlearn To RElearn. The available workshop material focuses on writing personal statements, finding scholarships, exploring university opportunities and receiving educational guidance.",
-        "The first published poster features Lana Shaugney, described on the poster as an education consultant. Further details such as dates, format and registration are not published until they are confirmed."
+        "The featured poster introduces a Global Workshop with Lana Shaugney, described on the poster as an education consultant, alongside our online youth workshop sessions."
       ],
       "objectives": [
         "Introduce practical guidance on personal statements",
         "Explain how to explore scholarship opportunities",
         "Share information about university opportunities",
-        "Support educational guidance for young learners"
+        "Support educational guidance for young learners through online sessions"
       ],
       "coverImage": "assets/WhatsApp%20Image%202026-11-19%20at%208.37.37%20PM.jpeg",
       "coverImageAlt": "Global Workshop poster featuring Lana Shaugney, education consultant, with personal statements and scholarships topics.",
@@ -21,6 +55,10 @@
         {
           "src": "assets/WhatsApp%20Image%202026-11-19%20at%208.37.37%20PM.jpeg",
           "alt": "Full Global Workshop poster with personal statements and scholarships information."
+        },
+        {
+          "src": "assets/optimized/workshop-online-1.jpg",
+          "alt": "UNlearn To RElearn online educational workshop session."
         }
       ],
       "date": "",
@@ -28,7 +66,40 @@
       "featured": true,
       "relatedActivities": [],
       "sourceNote": "The original workshop poster references Oxford Comma. This website does not claim an official partnership with the University of Oxford.",
-      "lastUpdated": ""
+      "lastUpdated": "2026-11-29"
+    },
+    {
+      "id": "school-workshops",
+      "slug": "school-workshops",
+      "title": "School & Community Workshops",
+      "shortDescription": "In-person educational workshops in local schools introducing students to academic opportunities, scholarships, and critical learning skills.",
+      "fullDescription": [
+        "UNlearn To RElearn began with educational workshops at local schools in Fowa, Kafr El-Sheikh, Egypt — introducing students to academic opportunities, scholarships, international programs, free learning resources, and the skills needed to pursue them.",
+        "Over time, these offline activities expanded to other schools and youth spaces, helping young people learn how to research, think critically, express themselves, and challenge limitations created by lack of information."
+      ],
+      "objectives": [
+        "Bring knowledge about scholarships and programs directly to school classrooms",
+        "Help students develop research, critical thinking, and self-expression skills",
+        "Bridge the information gap for students in underserved communities"
+      ],
+      "coverImage": "assets/optimized/workshop-school-1.png",
+      "coverImageAlt": "In-person educational workshop at a local school",
+      "gallery": [
+        {
+          "src": "assets/optimized/workshop-school-1.png",
+          "alt": "Offline educational workshop session with students at a local school."
+        },
+        {
+          "src": "assets/optimized/workshop-school-2.jpg",
+          "alt": "Students participating in an UNlearn To RElearn school workshop."
+        }
+      ],
+      "date": "",
+      "status": "published",
+      "featured": true,
+      "relatedActivities": [],
+      "sourceNote": "Photos from UNlearn To RElearn offline school workshops.",
+      "lastUpdated": "2026-11-29"
     }
   ]
 }

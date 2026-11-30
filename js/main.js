@@ -50,10 +50,10 @@
 
     const logo = UTR.el('img', {
       class: 'brand-logo',
-      src: 'assets/optimized/logo-navy.webp',
+      src: 'assets/optimized/logo-brand.png',
       alt: '',
       width: '1200',
-      height: '565'
+      height: '509'
     });
     const brand = UTR.el('a', {
       class: 'brand',

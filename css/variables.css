@@ -1,19 +1,23 @@
 /* Design tokens — UNlearn To RElearn */
 :root {
-  /* Brand palette */
-  --navy: #142B4A;
-  --navy-deep: #0F2038;
-  --navy-secondary: #203C5C;
-  --teal: #278C82;
-  --teal-dark: #1D7169;
-  --mint-soft: #E3F1EE;
-  --mint-light: #F0F8F6;
-  --bg: #F7F8FA;
+  /* Brand palette — Pure Blue & Safety Yellow */
+  --blue: #0000FF;
+  --blue-dark: #0000CC;
+  --yellow: #E6FF00;
+  --yellow-soft: #F7FFB3;
+  --navy: #0B1633;
+  --navy-deep: #070F24;
+  --navy-secondary: #0000FF;
+  --teal: #0000FF;
+  --teal-dark: #0000D6;
+  --mint-soft: #EEF2FF;
+  --mint-light: #F6F8FF;
+  --bg: #F8FAFC;
   --white: #FFFFFF;
-  --text: #142B4A;
+  --text: #0B1633;
   --text-secondary: #334155;
-  --text-muted: #64748B;
-  --border: #E2E8F0;
+  --text-muted: #5B6780;
+  --border: #DCE4F2;
 
   /* Typography */
   --font-heading: "Plus Jakarta Sans", "Manrope", "Segoe UI", Arial, sans-serif;

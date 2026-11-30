@@ -1,3 +1,464 @@
 {
-  "items": []
+  "items": [
+    {
+      "id": "uwc-scholarships",
+      "slug": "uwc-scholarships",
+      "title": "United World Colleges (UWC) Scholarships",
+      "organization": "United World Colleges",
+      "category": "scholarships",
+      "categoryLabel": "Scholarships",
+      "country": "International",
+      "location": "UWC Schools & Colleges Worldwide",
+      "ageRange": "Usually 16–19",
+      "format": "In-person (2 academic years, IB Diploma)",
+      "funding": "Full or partial need-based scholarship",
+      "deadline": "Varies by national committee",
+      "description": "United World Colleges is an international educational movement that brings together students from different countries and backgrounds to study in a multicultural environment, generally completing the International Baccalaureate Diploma Programme.",
+      "eligibility": [
+        "Meet the age (usually 16–19) and school requirements of the relevant national committee",
+        "Demonstrate motivation, curiosity and commitment to learning",
+        "Show willingness to contribute to a diverse community",
+        "Meet the committee's application and selection requirements"
+      ],
+      "benefits": [
+        "Full or partial financial assistance depending on financial need and available funding",
+        "Two-year International Baccalaureate (IB) Diploma Programme",
+        "Multicultural learning environment focused on leadership, community engagement and intercultural understanding"
+      ],
+      "instructions": "Find the relevant UWC national committee, review its eligibility requirements and application dates, complete the application, and participate in the selection process (which may include interviews and group activities).",
+      "officialUrl": "https://uwc.org/",
+      "coverImage": "assets/SS.jpg",
+      "coverImageAlt": "United World Colleges (UWC) Scholarships",
+      "lastUpdated": "2026-11-29",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "id": "yale-yygs",
+      "slug": "yale-yygs",
+      "title": "Yale Young Global Scholars (YYGS)",
+      "organization": "Yale University",
+      "category": "scholarships",
+      "categoryLabel": "Scholarships",
+      "country": "United States",
+      "location": "Yale University, New Haven, CT, USA",
+      "ageRange": "16–18 (by July 18, 2027)",
+      "format": "In-person (Two-week summer programme)",
+      "funding": "Up to 100% need-based tuition assistance",
+      "deadline": "Check official YYGS cycle",
+      "description": "A two-week summer academic programme at Yale University bringing together high school students from all countries to explore university-level topics across PLE, ASE, IST, LPC, and SGC tracks.",
+      "eligibility": [
+        "High school students aged 16–18 by July 18, 2027 from all countries",
+        "Able to participate in an intensive English-language academic programme",
+        "Meet the required graduation dates",
+        "Be a first-time YYGS participant"
+      ],
+      "benefits": [
+        "Need-based financial assistance available to applicants from all countries (partial or full tuition up to 100%; travel costs not necessarily covered)",
+        "Choice of tracks: Politics of Law and Economics (PLE), Applied Science and Engineering (ASE), Innovations in Science and Technology (IST), Literature, Philosophy and Culture (LPC), and Solving Global Challenges (SGC)"
+      ],
+      "instructions": "Complete the online application with academic information and school details, essays and short responses, school official information, and the financial aid section if applicable.",
+      "officialUrl": "https://globalscholars.yale.edu/",
+      "coverImage": "assets/SSSS.jpg",
+      "coverImageAlt": "Yale Young Global Scholars (YYGS)",
+      "lastUpdated": "2026-11-29",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "id": "afs-global-stem",
+      "slug": "afs-global-stem",
+      "title": "AFS Global STEM Academies",
+      "organization": "AFS Intercultural Programs",
+      "category": "scholarships",
+      "categoryLabel": "Scholarships",
+      "country": "Brazil, Egypt, or India",
+      "location": "12-week virtual + 4-week study abroad",
+      "ageRange": "15–17.5",
+      "format": "Hybrid (Virtual + In-person exchange)",
+      "funding": "100% Full Scholarship",
+      "deadline": "Check official AFS cycle",
+      "description": "A prestigious, fully funded hybrid program combining a 12-week virtual curriculum on STEM, sustainability, and global competence with a 4-week immersive study abroad exchange in Brazil, Egypt, or India.",
+      "eligibility": [
+        "High school students aged 15–17.5",
+        "Strong interest in STEM and sustainability",
+        "Proficient in English",
+        "Residing in eligible partner countries worldwide"
+      ],
+      "benefits": [
+        "100% full scholarship covering international airfare, housing, meals, medical insurance, local transportation, and cultural tours",
+        "Advanced Certificate from AFS & the University of Pennsylvania"
+      ],
+      "instructions": "Submit the online application, academic history/transcript, teacher recommendation letter, parent/guardian consent form, and complete a virtual interview.",
+      "officialUrl": "https://afs.org/global-stem/academies",
+      "coverImage": "assets/128cfe45-4d7e-4c94-957a-88d90b7b58b2.jpg",
+      "coverImageAlt": "AFS Global STEM Academies",
+      "lastUpdated": "2026-11-29",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "id": "assist-hmc",
+      "slug": "assist-hmc",
+      "title": "ASSIST & HMC High School Scholarships",
+      "organization": "ASSIST & HMC",
+      "category": "scholarships",
+      "categoryLabel": "Scholarships",
+      "country": "United States & United Kingdom",
+      "location": "Private boarding & day schools (US & UK)",
+      "ageRange": "Secondary school students",
+      "format": "In-person (1–2 academic years)",
+      "funding": "Full or substantial tuition waivers",
+      "deadline": "Check official ASSIST cycle",
+      "description": "Merit-based scholarships enabling outstanding international high school students to spend one or two years studying at leading private boarding and day schools in the United States or the United Kingdom.",
+      "eligibility": [
+        "Academically motivated secondary school students",
+        "Strong English proficiency",
+        "Adaptability and active extracurricular involvement"
+      ],
+      "benefits": [
+        "Full or substantial tuition waivers",
+        "Room and board with host families or dormitories",
+        "College counseling support"
+      ],
+      "instructions": "Complete the online application with school transcripts, English proficiency assessment (e.g., Duolingo English Test), essays, and personal interview.",
+      "officialUrl": "https://assistscholars.org",
+      "coverImage": "assets/AA.jpg",
+      "coverImageAlt": "ASSIST & HMC High School Scholarships",
+      "lastUpdated": "2026-11-29",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "lajf-camp-rising-sun",
+      "slug": "lajf-camp-rising-sun",
+      "title": "LAJF International Summer Leadership Program",
+      "organization": "Louis August Jonas Foundation (LAJF)",
+      "category": "international-programs",
+      "categoryLabel": "International Programs",
+      "country": "United States",
+      "location": "New York, USA",
+      "ageRange": "14–16",
+      "format": "In-person (4-week residential summer)",
+      "funding": "Full scholarship (+ need-based travel grants)",
+      "deadline": "Check official LAJF cycle",
+      "description": "A four-week, fully funded international residential summer leadership program in New York that fosters cross-cultural understanding, ethical leadership, and community building.",
+      "eligibility": [
+        "Young people aged 14–16 from around the world",
+        "Demonstrated leadership potential, intellectual curiosity, and emotional maturity"
+      ],
+      "benefits": [
+        "Full scholarship covering all program costs, lodging, meals, and activities for the entire four-week session",
+        "Travel grants available based on financial need"
+      ],
+      "instructions": "Submit the online application form, personal reflection essays, one reference letter, and complete an online interview.",
+      "officialUrl": "https://www.lajf.org",
+      "coverImage": "assets/CC.jpg",
+      "coverImageAlt": "LAJF International Summer Leadership Program",
+      "lastUpdated": "2026-11-29",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "id": "flex-program",
+      "slug": "flex-program",
+      "title": "FLEX Cultural Exchange Program",
+      "organization": "U.S. Department of State",
+      "category": "international-programs",
+      "categoryLabel": "International Programs",
+      "country": "United States",
+      "location": "U.S. High Schools & Host Families",
+      "ageRange": "High school (Grades 9–11)",
+      "format": "In-person (1 full academic year)",
+      "funding": "Fully funded exchange scholarship",
+      "deadline": "Check official FLEX cycle",
+      "description": "A U.S. Department of State-sponsored cultural exchange program allowing secondary school students to live with an American host family and attend a U.S. high school for one full academic year.",
+      "eligibility": [
+        "High school students (typically Grades 9–11) from eligible partner countries across Europe, Eurasia, the Middle East, Africa, Asia, and Latin America",
+        "Good academic standing and English language skills"
+      ],
+      "benefits": [
+        "Round-trip international airfare",
+        "Monthly living stipend",
+        "Host family placement, U.S. high school enrollment, and comprehensive medical insurance"
+      ],
+      "instructions": "Complete the online preliminary application, English language testing, proctored essays, school transcripts, and in-person or virtual interviews.",
+      "officialUrl": "https://www.discoverflexglobal.org",
+      "coverImage": "assets/E.jpg",
+      "coverImageAlt": "FLEX Cultural Exchange Program",
+      "lastUpdated": "2026-11-29",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "technovation-girls",
+      "slug": "technovation-girls",
+      "title": "Technovation Girls",
+      "organization": "Technovation",
+      "category": "competitions",
+      "categoryLabel": "Competitions",
+      "country": "Global",
+      "location": "Online / Global",
+      "ageRange": "8–18 (on August 1, 2027)",
+      "format": "Team of 1–5 students (Online)",
+      "funding": "Free to participate",
+      "deadline": "Check official Technovation cycle",
+      "description": "A global technology and entrepreneurship programme that encourages girls (plus a pilot Co-ed Track) to identify problems in their communities and develop digital solutions using programming, mobile applications and artificial intelligence.",
+      "eligibility": [
+        "Ages 8–18 on August 1, 2027 (Global)",
+        "Teams of 1–5 students",
+        "Tracks: Technovation Girls and a pilot Co-ed Track"
+      ],
+      "benefits": [
+        "Free participation",
+        "Hands-on experience building a mobile/web app or AI-based solution and business plan"
+      ],
+      "instructions": "Identify a real-world problem, develop a mobile or web application or AI-based solution, prepare a business plan, submit supporting materials, and obtain parent/guardian consent where required.",
+      "officialUrl": "https://technovationchallenge.org/",
+      "coverImage": "assets/Q.jpg",
+      "coverImageAlt": "Technovation Girls",
+      "lastUpdated": "2026-11-29",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "id": "conrad-challenge",
+      "slug": "conrad-challenge",
+      "title": "Conrad Challenge",
+      "organization": "Conrad Foundation",
+      "category": "competitions",
+      "categoryLabel": "Competitions",
+      "country": "Global",
+      "location": "Online & Innovation Summit",
+      "ageRange": "Student teams",
+      "format": "Multi-stage Innovation Competition",
+      "funding": "Competition stages",
+      "deadline": "January 8, 2027 (Innovation Stage)",
+      "description": "An international student innovation and entrepreneurship competition featuring an Activation Stage, Innovation Stage, and Innovation Summit where finalists present their projects.",
+      "eligibility": [
+        "Check whether registration is open for new teams; the current Innovation Stage is intended for teams that completed the Activation Stage"
+      ],
+      "benefits": [
+        "Develop an innovation and business proposal",
+        "Finalists present at the Innovation Summit (April 21–24, 2027)"
+      ],
+      "instructions": "Review the 2026–2027 cycle timeline on the official website (Activation Stage ended October 30, 2026; Innovation Stage deadline January 8, 2027).",
+      "officialUrl": "https://conrad.spacecenter.org/",
+      "coverImage": "assets/QQQQ.jpg",
+      "coverImageAlt": "Conrad Challenge",
+      "lastUpdated": "2026-11-29",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "breakthrough-junior-challenge",
+      "slug": "breakthrough-junior-challenge",
+      "title": "Breakthrough Junior Challenge",
+      "organization": "Breakthrough Prize Foundation",
+      "category": "competitions",
+      "categoryLabel": "Competitions",
+      "country": "Global",
+      "location": "Online (Video Submission)",
+      "ageRange": "Check official age rules",
+      "format": "Online (Max 2-minute video)",
+      "funding": "Free entry · USD 400,000 total prizes",
+      "deadline": "Check official challenge cycle",
+      "description": "An annual global science video competition where students select a scientific theory, concept or principle and explain it through a creative video of no more than two minutes.",
+      "eligibility": [
+        "Free entry for eligible students worldwide",
+        "Submit a creative video (max 2 minutes) explaining a scientific theory, concept or principle"
+      ],
+      "benefits": [
+        "USD 250,000 post-secondary scholarship for the winner",
+        "USD 50,000 for the winner's teacher",
+        "USD 100,000 science laboratory for the winner's school"
+      ],
+      "instructions": "Select a scientific theory, concept or principle, explain it through a creative video under two minutes, submit the video and application information, and participate in the peer-review process.",
+      "officialUrl": "https://breakthroughjuniorchallenge.org/",
+      "coverImage": "assets/R.jpg",
+      "coverImageAlt": "Breakthrough Junior Challenge",
+      "lastUpdated": "2026-11-29",
+      "featured": true,
+      "status": "published"
+    },
+    {
+      "id": "blue-ocean-competition",
+      "slug": "blue-ocean-competition",
+      "title": "Blue Ocean Student Entrepreneur Competition",
+      "organization": "Blue Ocean Competition",
+      "category": "competitions",
+      "categoryLabel": "Competitions",
+      "country": "Global",
+      "location": "Virtual / Worldwide",
+      "ageRange": "14–18",
+      "format": "Virtual (Individual or team up to 5)",
+      "funding": "Free registration · Cash prizes",
+      "deadline": "Check official competition cycle",
+      "description": "The largest virtual entrepreneurship pitch competition for high school students, challenging participants to create innovative 'blue ocean' business concepts in uncontested market spaces.",
+      "eligibility": [
+        "High school students aged 14–18 worldwide",
+        "Compete individually or in teams of up to 5 members"
+      ],
+      "benefits": [
+        "Cash prizes for top winners",
+        "Feedback from experienced entrepreneurs and global certificates"
+      ],
+      "instructions": "Complete free online registration and submit a 5-minute video pitch presentation accompanied by a business pitch deck.",
+      "officialUrl": "https://blueoceancompetition.org",
+      "coverImage": "assets/RR.jpg",
+      "coverImageAlt": "Blue Ocean Student Entrepreneur Competition",
+      "lastUpdated": "2026-11-29",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "unicef-internship",
+      "slug": "unicef-internship",
+      "title": "UNICEF Internship Programme",
+      "organization": "UNICEF",
+      "category": "internships",
+      "categoryLabel": "Internships",
+      "country": "International",
+      "location": "Global UNICEF Offices / Remote",
+      "ageRange": "Minimum age 18",
+      "format": "Varies by vacancy",
+      "funding": "Check specific vacancy",
+      "deadline": "Advertised throughout the year",
+      "description": "UNICEF offers internship opportunities to students and recent graduates who want to gain practical experience in international development and contribute to work related to children's rights and well-being.",
+      "eligibility": [
+        "Minimum age 18 (International applicants)",
+        "Enrolled in an undergraduate, graduate, or PhD programme, or graduated within the previous two years",
+        "Proficient in at least one UNICEF working language: English, French or Spanish"
+      ],
+      "benefits": [
+        "Practical experience in education, communications, research, data, policy, administration, technology and more"
+      ],
+      "instructions": "Prepare a CV or résumé, academic information, motivation statement or cover letter if requested, and apply to open vacancies on the official UNICEF careers portal.",
+      "officialUrl": "https://www.unicef.org/careers/internships",
+      "coverImage": "",
+      "coverImageAlt": "",
+      "lastUpdated": "2026-11-29",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "un-secretariat-internship",
+      "slug": "un-secretariat-internship",
+      "title": "United Nations Secretariat Internship Programme",
+      "organization": "United Nations Secretariat",
+      "category": "internships",
+      "categoryLabel": "Internships",
+      "country": "International",
+      "location": "UN Secretariat Duty Stations",
+      "ageRange": "Check specific vacancy",
+      "format": "2 to 6 months",
+      "funding": "Unpaid (intern covers living & travel costs)",
+      "deadline": "Varies by vacancy",
+      "description": "The United Nations Secretariat offers internship opportunities for students and recent graduates interested in international affairs, diplomacy, research, communications and public policy.",
+      "eligibility": [
+        "Enrolled in or recently graduated from a Bachelor's, Master's or PhD programme",
+        "Strong English or French proficiency",
+        "Not the child or sibling of a UN Secretariat staff member"
+      ],
+      "benefits": [
+        "Two to six months of experience in international affairs, diplomacy, research, communications and public policy",
+        "Note: UN Secretariat internships are unpaid; travel, accommodation, insurance and living costs are the intern's responsibility"
+      ],
+      "instructions": "Submit an online application with a cover letter, Personal History Profile, academic and professional information, and references where requested.",
+      "officialUrl": "https://www.un.org/en/academic-impact/page/internships",
+      "coverImage": "",
+      "coverImageAlt": "",
+      "lastUpdated": "2026-11-29",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "harvard-cs50",
+      "slug": "harvard-cs50",
+      "title": "Harvard CS50 – Introduction to Computer Science",
+      "organization": "Harvard University",
+      "category": "online-courses",
+      "categoryLabel": "Online Courses",
+      "country": "Online",
+      "location": "Online & Self-paced",
+      "ageRange": "Beginner-friendly (Open to all)",
+      "format": "Online, self-paced",
+      "funding": "Free to study (OpenCourseWare)",
+      "deadline": "Open year-round",
+      "description": "Harvard's introductory computer science course teaches students how to think algorithmically and solve problems through Scratch, C, Python, SQL, HTML/CSS/JavaScript, web programming, and Artificial Intelligence.",
+      "eligibility": [
+        "No previous computer science experience is required",
+        "Students complete problem sets and a final project"
+      ],
+      "benefits": [
+        "Free to study through the official OpenCourseWare course",
+        "Free CS50 certificate available to eligible learners who satisfy course requirements (verified edX certificate is optional and paid)"
+      ],
+      "instructions": "Enroll online through the official CS50 OpenCourseWare course and complete the problem sets and final project at your own pace.",
+      "officialUrl": "",
+      "coverImage": "assets/T.jpg",
+      "coverImageAlt": "Harvard CS50 Introduction to Computer Science",
+      "lastUpdated": "2026-11-29",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "mit-opencourseware",
+      "slug": "mit-opencourseware",
+      "title": "MIT OpenCourseWare",
+      "organization": "Massachusetts Institute of Technology (MIT)",
+      "category": "online-courses",
+      "categoryLabel": "Online Courses",
+      "country": "Online",
+      "location": "Online & Self-paced",
+      "ageRange": "Introductory to advanced",
+      "format": "Online, self-paced (No registration required)",
+      "funding": "Completely free",
+      "deadline": "Open year-round",
+      "description": "A free educational platform providing lecture notes, reading lists, video lectures, assignments, and exams from thousands of MIT courses across mathematics, physics, computer science, engineering, economics, humanities, and more.",
+      "eligibility": [
+        "Open to all learners worldwide; registration is not required"
+      ],
+      "benefits": [
+        "Completely free access to MIT university-level materials",
+        "Note: MIT OpenCourseWare does not provide certificates, academic credit or formal course completion recognition"
+      ],
+      "instructions": "Visit the MIT OpenCourseWare website, browse subjects, and study lecture materials at your own pace.",
+      "officialUrl": "https://ocw.mit.edu/",
+      "coverImage": "assets/M.jpeg",
+      "coverImageAlt": "MIT OpenCourseWare",
+      "lastUpdated": "2026-11-29",
+      "featured": false,
+      "status": "published"
+    },
+    {
+      "id": "zooniverse-research",
+      "slug": "zooniverse-research",
+      "title": "Zooniverse – People-Powered Research",
+      "organization": "Zooniverse",
+      "category": "volunteering",
+      "categoryLabel": "Volunteering Opportunities",
+      "country": "Worldwide",
+      "location": "Online / Worldwide",
+      "ageRange": "Anyone (youth privacy rules apply)",
+      "format": "Online citizen-science volunteering",
+      "funding": "Free",
+      "deadline": "Open year-round",
+      "description": "A global citizen-science platform that allows volunteers to contribute to real research projects by helping scientists classify galaxies, identify wildlife, and study historical documents.",
+      "eligibility": [
+        "Anyone worldwide can participate; additional youth privacy rules apply to account creation",
+        "No specialized academic background required"
+      ],
+      "benefits": [
+        "Contribute directly to real scientific and historical research tasks online for free"
+      ],
+      "instructions": "Visit the projects page, select an area of interest, complete the project's tutorial, and start contributing to the research tasks.",
+      "officialUrl": "https://www.zooniverse.org/",
+      "coverImage": "",
+      "coverImageAlt": "",
+      "lastUpdated": "2026-11-29",
+      "featured": false,
+      "status": "published"
+    }
+  ]
 }
